@@ -1,0 +1,102 @@
+{
+  "regression": [
+    {
+      "Stage": "5_Boosting",
+      "Model": "AdaBoostRegressor (tuned)",
+      "Task": "Regression",
+      "RMSE_mean": 16.431743341770904,
+      "RMSE_std": 1.7927771338511354,
+      "MAE_mean": 11.369593008992956,
+      "MAE_std": 0.5668601304790822,
+      "MAPE_mean": 11.575624854254952,
+      "MAPE_std": 0.3030194257377711,
+      "R2_mean": 0.8402532976667757,
+      "R2_std": 0.025768891815490153,
+      "OOF_R2": 0.8390009171377731,
+      "OOF_RMSE": 16.529254039474733,
+      "best_params": {
+        "max_depth": 6,
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      }
+    },
+    {
+      "Stage": "5_Boosting",
+      "Model": "XGBRegressor (tuned+ES)",
+      "Task": "Regression",
+      "RMSE_mean": 13.387576745197245,
+      "RMSE_std": 1.4384183801578005,
+      "MAE_mean": 9.28846435546875,
+      "MAE_std": 0.540147504872486,
+      "MAPE_mean": 9.400012546624238,
+      "MAPE_std": 0.4042675720007601,
+      "R2_mean": 0.8942560076713562,
+      "R2_std": 0.014139120849778093,
+      "OOF_R2": 0.8931669272444243,
+      "OOF_RMSE": 13.464629676316584,
+      "best_params": {
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "subsample": 0.75,
+        "colsample_bytree": 0.7,
+        "min_child_weight": 4,
+        "reg_lambda": 4.0
+      },
+      "mean_best_iteration": 458.0
+    }
+  ],
+  "classification": [
+    {
+      "Stage": "5_Boosting",
+      "Model": "AdaBoostClassifier (tuned)",
+      "Task": "Classification",
+      "Accuracy_mean": 0.6819999999999999,
+      "Accuracy_std": 0.01592168332809067,
+      "Precision_mean": 0.6742294268823948,
+      "Precision_std": 0.016456960215207577,
+      "Recall_mean": 0.6889777035275975,
+      "Recall_std": 0.0273093645301552,
+      "F1_mean": 0.6812142939091013,
+      "F1_std": 0.017325693398172717,
+      "ROC_AUC_mean": 0.7498936349090798,
+      "ROC_AUC_std": 0.019246918685417714,
+      "Gini_mean": 0.4997872698181595,
+      "Gini_std": 0.03849383737083543,
+      "OOF_ROC_AUC": 0.7494462814215602,
+      "OOF_Gini": 0.49889256284312045,
+      "best_params": {
+        "max_depth": 2,
+        "n_estimators": 120,
+        "learning_rate": 0.1
+      }
+    },
+    {
+      "Stage": "5_Boosting",
+      "Model": "XGBClassifier (tuned+ES)",
+      "Task": "Classification",
+      "Accuracy_mean": 0.68025,
+      "Accuracy_std": 0.014435200033252035,
+      "Precision_mean": 0.6725895862123309,
+      "Precision_std": 0.012634335567953075,
+      "Recall_mean": 0.6859371586455054,
+      "Recall_std": 0.021280541505648922,
+      "F1_mean": 0.6791224200797232,
+      "F1_std": 0.01582664375205148,
+      "ROC_AUC_mean": 0.7568359974602663,
+      "ROC_AUC_std": 0.017045344968507736,
+      "Gini_mean": 0.5136719949205324,
+      "Gini_std": 0.03409068993701547,
+      "OOF_ROC_AUC": 0.7560096406292665,
+      "OOF_Gini": 0.5120192812585329,
+      "best_params": {
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 4,
+        "reg_lambda": 2.0
+      },
+      "mean_best_iteration": 148.4
+    }
+  ]
+}

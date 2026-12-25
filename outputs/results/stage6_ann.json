@@ -1,0 +1,42 @@
+{
+  "regression": [
+    {
+      "Stage": "6_ANN",
+      "Model": "PyTorch MLP (ANN)",
+      "Task": "Regression",
+      "RMSE_mean": 17.26396810543772,
+      "RMSE_std": 0.8791947335084704,
+      "MAE_mean": 12.06794548034668,
+      "MAE_std": 0.2492133285688313,
+      "MAPE_mean": 11.994321515224854,
+      "MAPE_std": 0.4464332721872749,
+      "R2_mean": 0.8239957928657532,
+      "R2_std": 0.007854810154649257,
+      "OOF_R2": 0.823914723152854,
+      "OOF_RMSE": 17.28634099032075,
+      "mean_epochs": 67.4
+    }
+  ],
+  "classification": [
+    {
+      "Stage": "6_ANN",
+      "Model": "PyTorch MLP (ANN)",
+      "Task": "Classification",
+      "Accuracy_mean": 0.6584999999999999,
+      "Accuracy_std": 0.02071231517720797,
+      "Precision_mean": 0.6492081120074717,
+      "Precision_std": 0.017366242808930298,
+      "Recall_mean": 0.6692282978860116,
+      "Recall_std": 0.03223989278543529,
+      "F1_mean": 0.6589408934511543,
+      "F1_std": 0.02373727539537438,
+      "ROC_AUC_mean": 0.7281542538741791,
+      "ROC_AUC_std": 0.021298524997182298,
+      "Gini_mean": 0.4563085077483581,
+      "Gini_std": 0.042597049994364596,
+      "OOF_ROC_AUC": 0.7278627588062383,
+      "OOF_Gini": 0.4557255176124766,
+      "mean_epochs": 19.8
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "validation_protocol": "genuine_nested_cv_5x4_with_cross_fitted_te",
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "reg_model_names": [
+    "Poly2+LocInter (clean-train)",
+    "Poly2+LocInter (full-train)",
+    "XGB_reg (clean-train)",
+    "HistGB_reg (clean-train)",
+    "MLP_reg (clean-train)"
+  ],
+  "clf_model_names": [
+    "LogReg_v2 (L2)",
+    "LogReg_v2 (Spline+L2)",
+    "XGB_clf_v2",
+    "HistGB_clf_v2",
+    "AdaBoost_clf_v2",
+    "MLP_clf_v2"
+  ],
+  "reg_weights": {
+    "Poly2+LocInter (clean-train)": 0.5352,
+    "Poly2+LocInter (full-train)": 0.1233,
+    "XGB_reg (clean-train)": 0.1664,
+    "HistGB_reg (clean-train)": 0.068,
+    "MLP_reg (clean-train)": 0.1071
+  },
+  "clf_weights": {
+    "LogReg_v2 (L2)": 0.0405,
+    "LogReg_v2 (Spline+L2)": 0.4302,
+    "XGB_clf_v2": 0.3279,
+    "HistGB_clf_v2": 0.0476,
+    "AdaBoost_clf_v2": 0.0375,
+    "MLP_clf_v2": 0.1163
+  },
+  "fold_reg_weights": [
+    [
+      0.4432,
+      0.1776,
+      0.1717,
+      0.0311,
+      0.1764
+    ],
+    [
+      0.668,
+      0.1227,
+      0.0948,
+      0.1145,
+      0.0
+    ],
+    [
+      0.5483,
+      0.0818,
+      0.2634,
+      0.0,
+      0.1065
+    ],
+    [
+      0.3992,
+      0.2115,
+      0.1677,
+      0.0905,
+      0.1311
+    ],
+    [
+      0.6174,
+      0.0227,
+      0.1345,
+      0.104,
+      0.1214
+    ]
+  ],
+  "fold_clf_weights": [
+    [
+      0.0,
+      0.3991,
+      0.1716,
+      0.1399,
+      0.0,
+      0.2894
+    ],
+    [
+      0.0,
+      0.4218,
+      0.3147,
+      0.0,
+      0.0884,
+      0.175
+    ],
+    [
+      0.0,
+      0.4348,
+      0.4315,
+      0.0,
+      0.0165,
+      0.1172
+    ],
+    [
+      0.0841,
+      0.4497,
+      0.3964,
+      0.0698,
+      0.0,
+      0.0
+    ],
+    [
+      0.1183,
+      0.4458,
+      0.325,
+      0.0284,
+      0.0825,
+      0.0
+    ]
+  ],
+  "nested_reg_clean_cv": {
+    "R2_mean": 0.9046460477360936,
+    "R2_std": 0.007866402364066685,
+    "RMSE_mean": 11.953217787743279,
+    "RMSE_std": 0.49836177876914767,
+    "MAE_mean": 8.808535401078569,
+    "MAE_std": 0.28369586650497086,
+    "MAPE_mean": 9.273373998085816,
+    "MAPE_std": 0.24535673932666854,
+    "OOF_R2": 0.9047234105918718,
+    "OOF_RMSE": 11.9628798638017,
+    "OOF_MAE": 8.808069974095208
+  },
+  "nested_clf_cv": {
+    "Accuracy_mean": 0.6907500000000001,
+    "Accuracy_std": 0.011280514172678485,
+    "Precision_mean": 0.6805429282275359,
+    "Precision_std": 0.010060697932973822,
+    "Recall_mean": 0.703661247831395,
+    "Recall_std": 0.020446517628961824,
+    "F1_mean": 0.6918030377057653,
+    "F1_std": 0.013319059696903194,
+    "ROC_AUC_mean": 0.76774211694115,
+    "ROC_AUC_std": 0.013872698681404255,
+    "Gini_mean": 0.5354842338823002,
+    "Gini_std": 0.02774539736280851,
+    "OOF_ROC_AUC": 0.7676349803116727,
+    "OOF_Gini": 0.5352699606233453
+  },
+  "nested_oof_lb": 71.99966856076085,
+  "threshold_audit": {
+    "business_goal_precision": 0.72,
+    "inner_calibration_target": 0.735,
+    "fold_thresholds": [
+      0.57,
+      0.58,
+      0.59,
+      0.58,
+      0.59
+    ],
+    "mean_threshold": 0.582,
+    "untouched_precision": 0.7359,
+    "untouched_precision_ci95": [
+      0.7136,
+      0.7571
+    ],
+    "untouched_recall": 0.5887,
+    "untouched_recall_ci95": [
+      0.5668,
+      0.6102
+    ],
+    "untouched_f1": 0.6541,
+    "untouched_accuracy": 0.6927,
+    "confusion_matrix": {
+      "tn": 1609,
+      "fp": 417,
+      "fn": 812,
+      "tp": 1162
+    }
+  },
+  "interval_audit": {
+    "method": "locality_conditional_finite_sample_split_conformal",
+    "nominal_coverage": 0.8,
+    "fold_q80_rel": [
+      0.14854,
+      0.14715,
+      0.14959,
+      0.14725,
+      0.1484
+    ],
+    "mean_q80_rel": 0.14819,
+    "locality_q80_rel": {
+      "Aundh": 0.15028,
+      "Baner": 0.15042,
+      "Hadapsar": 0.15795,
+      "Hinjewadi": 0.14238,
+      "Katraj": 0.15716,
+      "Kharadi": 0.15143,
+      "Kothrud": 0.13452,
+      "Pimpri": 0.14867,
+      "Shivajinagar": 0.1902,
+      "Undri": 0.14425,
+      "Viman Nagar": 0.14821,
+      "Wakad": 0.14732
+    },
+    "untouched_overall_coverage": 0.8082,
+    "untouched_overall_ci95": [
+      0.7957,
+      0.8202
+    ],
+    "untouched_global_band_overall_coverage": 0.7992,
+    "by_locality": {
+      "Aundh": {
+        "n_clean": 283,
+        "conformal_band_pct": 15.03,
+        "coverage": 0.8021,
+        "ci_95_low": 0.7518,
+        "ci_95_high": 0.8444,
+        "global_band_coverage": 0.7915
+      },
+      "Baner": {
+        "n_clean": 334,
+        "conformal_band_pct": 15.04,
+        "coverage": 0.8084,
+        "ci_95_low": 0.7628,
+        "ci_95_high": 0.847,
+        "global_band_coverage": 0.8054
+      },
+      "Hadapsar": {
+        "n_clean": 373,
+        "conformal_band_pct": 15.79,
+        "coverage": 0.8043,
+        "ci_95_low": 0.761,
+        "ci_95_high": 0.8414,
+        "global_band_coverage": 0.7855
+      },
+      "Hinjewadi": {
+        "n_clean": 397,
+        "conformal_band_pct": 14.24,
+        "coverage": 0.796,
+        "ci_95_low": 0.7536,
+        "ci_95_high": 0.8327,
+        "global_band_coverage": 0.801
+      },
+      "Katraj": {
+        "n_clean": 368,
+        "conformal_band_pct": 15.72,
+        "coverage": 0.8071,
+        "ci_95_low": 0.7637,
+        "ci_95_high": 0.8441,
+        "global_band_coverage": 0.769
+      },
+      "Kharadi": {
+        "n_clean": 335,
+        "conformal_band_pct": 15.14,
+        "coverage": 0.809,
+        "ci_95_low": 0.7634,
+        "ci_95_high": 0.8475,
+        "global_band_coverage": 0.794
+      },
+      "Kothrud": {
+        "n_clean": 349,
+        "conformal_band_pct": 13.45,
+        "coverage": 0.8109,
+        "ci_95_low": 0.7665,
+        "ci_95_high": 0.8485,
+        "global_band_coverage": 0.8453
+      },
+      "Pimpri": {
+        "n_clean": 371,
+        "conformal_band_pct": 14.87,
+        "coverage": 0.8005,
+        "ci_95_low": 0.7569,
+        "ci_95_high": 0.838,
+        "global_band_coverage": 0.7978
+      },
+      "Shivajinagar": {
+        "n_clean": 153,
+        "conformal_band_pct": 19.02,
+        "coverage": 0.817,
+        "ci_95_low": 0.7482,
+        "ci_95_high": 0.8702,
+        "global_band_coverage": 0.6797
+      },
+      "Undri": {
+        "n_clean": 296,
+        "conformal_band_pct": 14.42,
+        "coverage": 0.8142,
+        "ci_95_low": 0.766,
+        "ci_95_high": 0.8544,
+        "global_band_coverage": 0.8243
+      },
+      "Viman Nagar": {
+        "n_clean": 294,
+        "conformal_band_pct": 14.82,
+        "coverage": 0.8163,
+        "ci_95_low": 0.7681,
+        "ci_95_high": 0.8564,
+        "global_band_coverage": 0.8163
+      },
+      "Wakad": {
+        "n_clean": 426,
+        "conformal_band_pct": 14.73,
+        "coverage": 0.8192,
+        "ci_95_low": 0.7799,
+        "ci_95_high": 0.8529,
+        "global_band_coverage": 0.8169
+      }
+    }
+  },
+  "base_reg_clean_oof": {
+    "Poly2+LocInter (clean-train)": {
+      "RMSE": 12.064234637944853,
+      "MAE": 8.937109261781018,
+      "MAPE": 9.47725113367938,
+      "R2": 0.903102121174751
+    },
+    "Poly2+LocInter (full-train)": {
+      "RMSE": 12.083623735216717,
+      "MAE": 8.9595076530231,
+      "MAPE": 9.488794954234455,
+      "R2": 0.9027904110355214
+    },
+    "XGB_reg (clean-train)": {
+      "RMSE": 12.407727764039917,
+      "MAE": 9.057676466591666,
+      "MAPE": 9.471541305423765,
+      "R2": 0.8975058137104263
+    },
+    "HistGB_reg (clean-train)": {
+      "RMSE": 12.723723196367034,
+      "MAE": 9.241102646864219,
+      "MAPE": 9.621962319482206,
+      "R2": 0.8922187677241922
+    },
+    "MLP_reg (clean-train)": {
+      "RMSE": 12.56864262316135,
+      "MAE": 9.268483235424599,
+      "MAPE": 9.834325013364218,
+      "R2": 0.8948300966043161
+    }
+  },
+  "base_clf_oof": {
+    "LogReg_v2 (L2)": {
+      "Accuracy": 0.69275,
+      "Precision": 0.6844972758791481,
+      "Recall": 0.7001013171225937,
+      "F1": 0.6922113698973203,
+      "ROC_AUC": 0.7640766289502926,
+      "Gini": 0.5281532579005852
+    },
+    "LogReg_v2 (Spline+L2)": {
+      "Accuracy": 0.69025,
+      "Precision": 0.6822012890431334,
+      "Recall": 0.6970618034447822,
+      "F1": 0.6895514908544225,
+      "ROC_AUC": 0.7640936318237781,
+      "Gini": 0.5281872636475562
+    },
+    "XGB_clf_v2": {
+      "Accuracy": 0.69175,
+      "Precision": 0.6831438457736035,
+      "Recall": 0.7001013171225937,
+      "F1": 0.6915186389792344,
+      "ROC_AUC": 0.7655911349017984,
+      "Gini": 0.5311822698035968
+    },
+    "HistGB_clf_v2": {
+      "Accuracy": 0.68825,
+      "Precision": 0.6793290577207696,
+      "Recall": 0.6975683890577508,
+      "F1": 0.6883279180204949,
+      "ROC_AUC": 0.7636929391067091,
+      "Gini": 0.5273858782134182
+    },
+    "AdaBoost_clf_v2": {
+      "Accuracy": 0.6945,
+      "Precision": 0.6844946025515211,
+      "Recall": 0.7066869300911854,
+      "F1": 0.6954137587238285,
+      "ROC_AUC": 0.7645502089853187,
+      "Gini": 0.5291004179706373
+    },
+    "MLP_clf_v2": {
+      "Accuracy": 0.6885,
+      "Precision": 0.6751684311838306,
+      "Recall": 0.7107396149949341,
+      "F1": 0.692497532082922,
+      "ROC_AUC": 0.7604657687149129,
+      "Gini": 0.5209315374298258
+    }
+  }
+}

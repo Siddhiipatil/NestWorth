@@ -1,0 +1,29 @@
+Task,Stage,Model,RMSE,MAE,R2,Accuracy,Precision,Recall,F1,ROC_AUC
+Regression (price_lakh),"7b_V2_Deployed (Genuine 5x4 Nested CV, Clean)",V2 Production Ensemble (Cross-Fitted TE: Poly2+LocInter + XGB + HistGB + MLP),11.95 ± 0.50,8.81 ± 0.28,0.9046 ± 0.0079,—,—,—,—,—
+Classification (sold_30d),7b_V2_Deployed (Genuine 5x4 Nested CV),V2 Production Ensemble (Cross-Fitted TE: LogReg + Spline + XGB + HistGB),—,—,—,0.6908 ± 0.0113,0.6805 ± 0.0101,0.7037 ± 0.0204,0.6918 ± 0.0133,0.7677 ± 0.0139
+Regression (price_lakh),7_Final_Ensemble,Final Ensemble (Poly2 + XGB + Ridge),12.67 ± 1.06,9.06 ± 0.44,0.9053 ± 0.0084,—,—,—,—,—
+Regression (price_lakh),3_Regression,Polynomial deg=2 (raw),12.85 ± 0.86,9.35 ± 0.39,0.9026 ± 0.0056,—,—,—,—,—
+Regression (price_lakh),5_Boosting,XGBRegressor (tuned+ES),13.39 ± 1.44,9.29 ± 0.54,0.8943 ± 0.0141,—,—,—,—,—
+Regression (price_lakh),3_Regression,LinearRegression (raw),13.84 ± 0.98,10.13 ± 0.39,0.8870 ± 0.0071,—,—,—,—,—
+Regression (price_lakh),3_Regression,Ridge (raw),13.85 ± 0.99,10.13 ± 0.40,0.8869 ± 0.0072,—,—,—,—,—
+Regression (price_lakh),3_Regression,Lasso (raw),13.92 ± 1.02,10.10 ± 0.44,0.8857 ± 0.0076,—,—,—,—,—
+Regression (price_lakh),3_Regression,Polynomial deg=2 (log),13.84 ± 2.21,9.07 ± 0.43,0.8853 ± 0.0319,—,—,—,—,—
+Regression (price_lakh),3_Regression,ElasticNet (raw),14.19 ± 1.09,10.26 ± 0.44,0.8813 ± 0.0087,—,—,—,—,—
+Regression (price_lakh),3_Regression,Ridge (log),14.19 ± 2.13,9.30 ± 0.46,0.8797 ± 0.0307,—,—,—,—,—
+Regression (price_lakh),3_Regression,LinearRegression (log),14.19 ± 2.11,9.31 ± 0.46,0.8797 ± 0.0303,—,—,—,—,—
+Regression (price_lakh),3_Regression,ElasticNet (log),14.22 ± 2.03,9.33 ± 0.46,0.8794 ± 0.0289,—,—,—,—,—
+Regression (price_lakh),3_Regression,Lasso (log),14.22 ± 2.04,9.33 ± 0.46,0.8794 ± 0.0290,—,—,—,—,—
+Regression (price_lakh),5_Boosting,AdaBoostRegressor (tuned),16.43 ± 1.79,11.37 ± 0.57,0.8403 ± 0.0258,—,—,—,—,—
+Regression (price_lakh),6_ANN,PyTorch MLP (ANN),17.26 ± 0.88,12.07 ± 0.25,0.8240 ± 0.0079,—,—,—,—,—
+Regression (price_lakh),4_Trees_Bagging_RF,BaggingRegressor,19.56 ± 3.23,11.51 ± 0.70,0.7731 ± 0.0557,—,—,—,—,—
+Regression (price_lakh),4_Trees_Bagging_RF,RandomForestRegressor,20.64 ± 2.88,12.42 ± 0.64,0.7481 ± 0.0489,—,—,—,—,—
+Regression (price_lakh),4_Trees_Bagging_RF,DecisionTree (depth=6),22.78 ± 3.04,14.22 ± 0.75,0.6932 ± 0.0561,—,—,—,—,—
+Classification (sold_30d),7_Final_Ensemble,Final Ensemble (XGB + AdaBoost + LogReg),—,—,—,0.6800 ± 0.0171,0.6717 ± 0.0183,0.6885 ± 0.0193,0.6799 ± 0.0161,0.7574 ± 0.0188
+Classification (sold_30d),5_Boosting,XGBClassifier (tuned+ES),—,—,—,0.6803 ± 0.0144,0.6726 ± 0.0126,0.6859 ± 0.0213,0.6791 ± 0.0158,0.7568 ± 0.0170
+Classification (sold_30d),5_Boosting,AdaBoostClassifier (tuned),—,—,—,0.6820 ± 0.0159,0.6742 ± 0.0165,0.6890 ± 0.0273,0.6812 ± 0.0173,0.7499 ± 0.0192
+Classification (sold_30d),3_Regression,LogisticRegression (L2),—,—,—,0.6792 ± 0.0228,0.6709 ± 0.0196,0.6865 ± 0.0325,0.6785 ± 0.0251,0.7474 ± 0.0221
+Classification (sold_30d),3_Regression,LogisticRegression (Poly deg=2),—,—,—,0.6807 ± 0.0178,0.6747 ± 0.0176,0.6819 ± 0.0217,0.6782 ± 0.0184,0.7456 ± 0.0186
+Classification (sold_30d),4_Trees_Bagging_RF,RandomForestClassifier,—,—,—,0.6765 ± 0.0068,0.6713 ± 0.0082,0.6758 ± 0.0249,0.6732 ± 0.0110,0.7380 ± 0.0155
+Classification (sold_30d),4_Trees_Bagging_RF,BaggingClassifier,—,—,—,0.6670 ± 0.0151,0.6616 ± 0.0151,0.6662 ± 0.0192,0.6638 ± 0.0154,0.7338 ± 0.0141
+Classification (sold_30d),6_ANN,PyTorch MLP (ANN),—,—,—,0.6585 ± 0.0207,0.6492 ± 0.0174,0.6692 ± 0.0322,0.6589 ± 0.0237,0.7282 ± 0.0213
+Classification (sold_30d),4_Trees_Bagging_RF,DecisionTree (depth=6),—,—,—,0.6413 ± 0.0171,0.6284 ± 0.0255,0.6788 ± 0.0425,0.6510 ± 0.0101,0.6839 ± 0.0218

@@ -1,0 +1,10 @@
+Stage,Model,Accuracy (CV mean ± std),Precision (CV mean ± std),Recall (CV mean ± std),F1 (CV mean ± std),ROC-AUC (CV mean ± std),Gini (CV mean ± std)
+7_Final_Ensemble,Final Ensemble (XGB + AdaBoost + LogReg),0.6800 ± 0.0171,0.6717 ± 0.0183,0.6885 ± 0.0193,0.6799 ± 0.0161,0.7574 ± 0.0188,0.5149 ± 0.0377
+5_Boosting,XGBClassifier (tuned+ES),0.6803 ± 0.0144,0.6726 ± 0.0126,0.6859 ± 0.0213,0.6791 ± 0.0158,0.7568 ± 0.0170,0.5137 ± 0.0341
+5_Boosting,AdaBoostClassifier (tuned),0.6820 ± 0.0159,0.6742 ± 0.0165,0.6890 ± 0.0273,0.6812 ± 0.0173,0.7499 ± 0.0192,0.4998 ± 0.0385
+3_Regression,LogisticRegression (L2),0.6792 ± 0.0228,0.6709 ± 0.0196,0.6865 ± 0.0325,0.6785 ± 0.0251,0.7474 ± 0.0221,0.4947 ± 0.0442
+3_Regression,LogisticRegression (Poly deg=2),0.6807 ± 0.0178,0.6747 ± 0.0176,0.6819 ± 0.0217,0.6782 ± 0.0184,0.7456 ± 0.0186,0.4912 ± 0.0371
+4_Trees_Bagging_RF,RandomForestClassifier,0.6765 ± 0.0068,0.6713 ± 0.0082,0.6758 ± 0.0249,0.6732 ± 0.0110,0.7380 ± 0.0155,0.4759 ± 0.0310
+4_Trees_Bagging_RF,BaggingClassifier,0.6670 ± 0.0151,0.6616 ± 0.0151,0.6662 ± 0.0192,0.6638 ± 0.0154,0.7338 ± 0.0141,0.4677 ± 0.0282
+6_ANN,PyTorch MLP (ANN),0.6585 ± 0.0207,0.6492 ± 0.0174,0.6692 ± 0.0322,0.6589 ± 0.0237,0.7282 ± 0.0213,0.4563 ± 0.0426
+4_Trees_Bagging_RF,DecisionTree (depth=6),0.6413 ± 0.0171,0.6284 ± 0.0255,0.6788 ± 0.0425,0.6510 ± 0.0101,0.6839 ± 0.0218,0.3677 ± 0.0436

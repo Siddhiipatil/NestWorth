@@ -1,0 +1,20 @@
+{
+  "clean_price_resid_std_lakh": 11.963,
+  "clean_price_rel_resid_std_pct": 11.71,
+  "rf_price_residual_oob_r2": -0.0183,
+  "rf_clf_residual_oob_r2": -0.0111,
+  "locality_mean_residual": {
+    "Aundh": 0.23,
+    "Baner": -0.03,
+    "Hadapsar": 0.17,
+    "Hinjewadi": 0.16,
+    "Katraj": -0.47,
+    "Kharadi": -0.18,
+    "Kothrud": -0.19,
+    "Pimpri": -0.12,
+    "Shivajinagar": 1.11,
+    "Undri": -0.41,
+    "Viman Nagar": 0.09,
+    "Wakad": 0.03
+  }
+}
